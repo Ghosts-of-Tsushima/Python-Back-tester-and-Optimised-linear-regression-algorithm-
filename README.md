@@ -1,11 +1,8 @@
+I recommend you watch a video on simple non-perpendicular linear regression to understand how this works, but other than that there is no better way to undesrtand it by making ur own variation (maybe using the a different method such as an evolutionary algorithm that generates random lines, keeps the best ones and end the worst), lol this is such a cool idea I migh even try this.
 
+For use you can add your own CSV in the 2nd cell and just press run and it will still probably not work, you need to adjust the learning rate (im still working on how to do this, so it might take a couple gueses).
 
-
-I recommend you watch a video on simple non-perpendicular linear regression to understand how this works, but other than that there is no better way to undesrtand it by making ur own variation (maybe using the a different method such as an evolutionary 
-algorithm that generates random lines, keeps the best ones and end the worst), lol this is such a cool idea I migh even try this.
-
-What on earth does it do: This is a linear regression algorithm that uses the partial derivative of the perpendicular distance to a line of equation y =mx+c to sum how sensitive each point is to change in both x and c (partiual derivatives are with respect to 
-x and c).
+What on earth does it do: This is a linear regression algorithm that uses the partial derivative of the perpendicular distance to a line of equation y =mx+c to sum how sensitive each point is to change in both x and c (partiual derivatives are with respect to x and c).
 
 Gradient descent is then used in order to minimise how sensitive the points are to the m and c of the line
 
@@ -22,3 +19,6 @@ What is next:
 - I need to make a mini keyboard with the arrow keys as I have a 60% keyboard and it literally the only downside
 - Wanna try some AI stuff
 - Wanna try and make an evolutionarry optimiser (only the fittest survive type shi.... stuff)
+
+![example of line](./ASSETS/Example%20of%20line.png)
+
