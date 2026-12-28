@@ -1,5 +1,7 @@
 I recommend you watch a video on simple non-perpendicular linear regression to understand how this works, but other than that there is no better way to undesrtand it by making ur own variation (maybe using the a different method such as an evolutionary algorithm that generates random lines, keeps the best ones and end the worst), lol this is such a cool idea I migh even try this.
 
+AI: As someone still learning I did use AI to double check my code, however all of it has been written by me.
+
 For use you can add your own CSV in the 2nd cell and just press run and it will still probably not work, you need to adjust the learning rate (im still working on how to do this, so it might take a couple gueses).
 
 What on earth does it do: This is a linear regression algorithm that uses the partial derivative of the perpendicular distance to a line of equation y =mx+c to sum how sensitive each point is to change in both x and c (partiual derivatives are with respect to x and c).
